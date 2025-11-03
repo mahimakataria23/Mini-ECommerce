@@ -1,0 +1,292 @@
+[
+  {
+    "id": 1,
+    "name": "Aura Pro Gaming Laptop",
+    "price": 149990,
+    "description": "High-performance gaming with 16-inch 240Hz display and RTX 4070.",
+    "image": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=600&q=80",
+    "rating": 4.8,
+    "reviews": 310,
+    "category": "🖥️ Computers & Accessories"
+  },
+  {
+    "id": 2,
+    "name": "ThinkPad Executive Laptop",
+    "price": 119990,
+    "description": "Ultra-thin business laptop with 32GB RAM and 1TB SSD for professionals.",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&q=80",
+    "rating": 4.9,
+    "reviews": 190,
+    "category": "🖥️ Computers & Accessories"
+  },
+  {
+    "id": 3,
+    "name": "Odyssey 4K Curved Monitor",
+    "price": 64999,
+    "description": "32-inch 4K UHD 144Hz curved monitor for immersive gaming and productivity.",
+    "image": "https://images.unsplash.com/photo-1593340010859-83681428f58c?w=600&q=80",
+    "rating": 4.7,
+    "reviews": 452,
+    "category": "🖥️ Computers & Accessories"
+  },
+  {
+    "id": 4,
+    "name": "Apex Mechanical Keyboard",
+    "price": 8999,
+    "description": "Tenkeyless mechanical keyboard with RGB lighting and clicky blue switches.",
+    "image": "https://images.unsplash.com/photo-1587829741301-34b668751816?w=600&q=80",
+    "rating": 4.6,
+    "reviews": 1150,
+    "category": "🖥️ Computers & Accessories"
+  },
+  {
+    "id": 5,
+    "name": "ProGrip Ergonomic Mouse",
+    "price": 4499,
+    "description": "Wireless ergonomic mouse with 8 programmable buttons and 16K DPI sensor.",
+    "image": "https://images.unsplash.com/photo-1615663245657-ac8f050a7f7d?w=600&q=80",
+    "rating": 4.5,
+    "reviews": 788,
+    "category": "🖥️ Computers & Accessories"
+  },
+  {
+    "id": 6,
+    "name": "T7 External SSD 2TB",
+    "price": 12999,
+    "description": "Blazing-fast portable 2TB SSD with USB-C. Read speeds up to 1,050 MB/s.",
+    "image": "https://images.unsplash.com/photo-1601758063541-d5f38f381d83?w=600&q=80",
+    "rating": 4.9,
+    "reviews": 2300,
+    "category": "🖥️ Computers & Accessories"
+  },
+  {
+    "id": 7,
+    "name": "PixelCore Pro Smartphone",
+    "price": 89990,
+    "description": "The latest flagship smartphone with a 200MP camera and 144Hz display.",
+    "image": "https://images.unsplash.com/photo-1601784551446-20c9e07cdbf1?w=600&q=80",
+    "rating": 4.8,
+    "reviews": 512,
+    "category": "📱 Mobile Phones & Accessories"
+  },
+  {
+    "id": 8,
+    "name": "AuraBuds Pro 3",
+    "price": 18999,
+    "description": "True wireless earbuds with adaptive noise cancellation and spatial audio.",
+    "image": "https://images.unsplash.com/photo-1606741965326-cb990ae01bb2?w=600&q=80",
+    "rating": 4.7,
+    "reviews": 3402,
+    "category": "📱 Mobile Phones & Accessories"
+  },
+  {
+    "id": 9,
+    "name": "Chrono Smartwatch 6",
+    "price": 24990,
+    "description": "Advanced health tracking (ECG, SpO2) and 3-day battery life. Waterproof.",
+    "image": "https://images.unsplash.com/photo-1579586337278-35d98a1f592e?w=600&q=80",
+    "rating": 4.6,
+    "reviews": 1209,
+    "category": "📱 Mobile Phones & Accessories"
+  },
+  {
+    "id": 10,
+    "name": "ChargeMax Power Bank 20K",
+    "price": 2999,
+    "description": "20,000mAh high-speed power bank with 3 ports (2 USB-C, 1 USB-A).",
+    "image": "https://images.unsplash.com/photo-1610423319035-73f081d041c3?w=600&q=80",
+    "rating": 4.9,
+    "reviews": 5688,
+    "category": "📱 Mobile Phones & Accessories"
+  },
+  {
+    "id": 11,
+    "name": "Roam Portable Bluetooth Speaker",
+    "price": 8999,
+    "description": "Waterproof and drop-resistant portable speaker with 10-hour battery.",
+    "image": "https://images.unsplash.com/photo-1585298723682-9e516330a11d?w=600&q=80",
+    "rating": 4.7,
+    "reviews": 2100,
+    "category": "🎧 Audio & Entertainment"
+  },
+  {
+    "id": 12,
+    "name": "CinemaBar 5.1 Soundbar",
+    "price": 34990,
+    "description": "5.1-channel soundbar with wireless subwoofer and Dolby Atmos.",
+    "image": "https://images.unsplash.com/photo-1600003263720-95b45a4035d5?w=600&q=80",
+    "rating": 4.6,
+    "reviews": 890,
+    "category": "🎧 Audio & Entertainment"
+  },
+  {
+    "id": 13,
+    "name": "AudioMax Pro Headphones",
+    "price": 29990,
+    "description": "Studio-quality wireless headphones with industry-leading noise cancellation.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e5700a6c54e?w=600&q=80",
+    "rating": 4.8,
+    "reviews": 4310,
+    "category": "🎧 Audio & Entertainment"
+  },
+  {
+    "id": 14,
+    "name": "Podcaster Pro USB Microphone",
+    "price": 7999,
+    "description": "Studio-quality USB microphone for podcasting, streaming, and recording.",
+    "image": "https://images.unsplash.com/photo-1590602336046-159e69f36407?w=600&q=80",
+    "rating": 4.7,
+    "reviews": 1923,
+    "category": "🎧 Audio & Entertainment"
+  },
+  {
+    "id": 15,
+    "name": "Lumina 8K QLED Smart TV",
+    "price": 249990,
+    "description": "75-inch 8K QLED Smart TV with AI upscaling and quantum dot technology.",
+    "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=600&q=80",
+    "rating": 4.9,
+    "reviews": 120,
+    "category": "📺 TV & Home Appliances"
+  },
+  {
+    "id": 16,
+    "name": "FireStick 4K Max Streamer",
+    "price": 4499,
+    "description": "Streaming device with Wi-Fi 6, 4K UHD, Dolby Vision, and Alexa Voice Remote.",
+    "image": "https://images.unsplash.com/photo-1600985382025-4c6338e9e10a?w=600&q=80",
+    "rating": 4.7,
+    "reviews": 8904,
+    "category": "📺 TV & Home Appliances"
+  },
+  {
+    "id": 17,
+    "name": "Vortex Air Fryer XL",
+    "price": 8999,
+    "description": "8-quart large capacity air fryer with 12-in-1 cooking functions.",
+    "image": "https://images.unsplash.com/photo-1606103920275-520b93d8335c?w=600&q=80",
+    "rating": 4.8,
+    "reviews": 7652,
+    "category": "📺 TV & Home Appliances"
+  },
+  {
+    "id": 18,
+    "name": "RoboVac S10 Cleaner",
+    "price": 39990,
+    "description": "Robotic vacuum cleaner with LiDAR mapping and 3000Pa suction power.",
+    "image": "https://images.unsplash.com/photo-1573030211124-738d27487263?w=600&q=80",
+    "rating": 4.6,
+    "reviews": 980,
+    "category": "📺 TV & Home Appliances"
+  },
+  {
+    "id": 19,
+    "name": "EchoView Smart Speaker",
+    "price": 7999,
+    "description": "Smart speaker with Alexa and a vibrant display for music and smart home control.",
+    "image": "https://images.unsplash.com/photo-1543468205-c1b582f9c2a8?w=600&q=80",
+    "rating": 4.7,
+    "reviews": 11020,
+    "category": "🔋 Smart Home & IoT"
+  },
+  {
+    "id": 20,
+    "name": "Aura Smart Bulb Starter Kit",
+    "price": 3499,
+    "description": "4-pack of color-changing E26 smart bulbs. Works with Alexa & Google Home.",
+    "image": "https://images.unsplash.com/photo-1608226613002-99d8cf30910b?w=600&q=80",
+    "rating": 4.5,
+    "reviews": 3412,
+    "category": "🔋 Smart Home & IoT"
+  },
+  {
+    "id": 21,
+    "name": "SafeView Video Doorbell",
+    "price": 12990,
+    "description": "Wireless video doorbell with 2K resolution, motion detection, and 2-way audio.",
+    "image": "https://images.unsplash.com/photo-1583973228913-640a3e9c6a1b?w=600&q=80",
+    "rating": 4.4,
+    "reviews": 2109,
+    "category": "🔋 Smart Home & IoT"
+  },
+  {
+    "id": 22,
+    "name": "PlaySystem 5 Console",
+    "price": 49990,
+    "description": "Next-generation gaming console with ultra-fast SSD and 8K 120Hz support.",
+    "image": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=600&q=80",
+    "rating": 4.9,
+    "reviews": 15029,
+    "category": "🕹️ Gaming & Consoles"
+  },
+  {
+    "id": 23,
+    "name": "Oasis VR Headset",
+    "price": 34990,
+    "description": "All-in-one VR headset with 5K display and inside-out tracking.",
+    "image": "https://images.unsplash.com/photo-1544415231-18dcb7b1164c?w=600&q=80",
+    "rating": 4.6,
+    "reviews": 2344,
+    "category": "🕹️ Gaming & Consoles"
+  },
+  {
+    "id": 24,
+    "name": "Dominator Gaming Chair",
+    "price": 22990,
+    "description": "Ergonomic racing-style gaming chair with 4D armrests and lumbar support.",
+    "image": "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=600&q=80",
+    "rating": 4.5,
+    "reviews": 1123,
+    "category": "🕹️ Gaming & Consoles"
+  },
+  {
+    "id": 25,
+    "name": "StreamLink WiFi 6E Router",
+    "price": 19999,
+    "description": "Tri-band WiFi 6E router for blazing-fast speeds and low latency gaming.",
+    "image": "https://images.unsplash.com/photo-1587579733470-a35f0539659b?w=600&q=80",
+    "rating": 4.8,
+    "reviews": 887,
+    "category": "🔌 Cables & Components"
+  },
+  {
+    "id": 26,
+    "name": "RTX 4080 Super GPU",
+    "price": 110990,
+    "description": "NVIDIA GeForce RTX 4080 Super 16GB. The ultimate graphics card.",
+    "image": "https://images.unsplash.com/photo-1591488330339-2f6d731548e3?w=600&q=80",
+    "rating": 4.9,
+    "reviews": 432,
+    "category": "🔌 Cables & Components"
+  },
+  {
+    "id": 27,
+    "name": "Alpha A7 IV Mirrorless Camera",
+    "price": 229990,
+    "description": "Full-frame mirrorless camera with 33MP sensor and 4K 60p video.",
+    "image": "https://images.unsplash.com/photo-1512790182412-b19e6d62bc39?w=600&q=80",
+    "rating": 4.9,
+    "reviews": 312,
+    "category": "📸 Cameras & Accessories"
+  },
+  {
+    "id": 28,
+    "name": "Hero 12 Action Camera",
+    "price": 39990,
+    "description": "Waterproof 5.3K60 action camera with HyperSmooth 6.0 stabilization.",
+    "image": "https://images.unsplash.com/photo-1555521946-4a7b73832168?w=600&q=80",
+    "rating": 4.7,
+    "reviews": 975,
+    "category": "📸 Cameras & Accessories"
+  },
+  {
+    "id": 29,
+    "name": "Aero 4 Pro Drone",
+    "price": 119990,
+    "description": "4K camera drone with 3-axis gimbal, 30-min flight time, and obstacle avoidance.",
+    "image": "https://images.unsplash.com/photo-1527977966376-187b925243f2?w=600&q=80",
+    "rating": 4.8,
+    "reviews": 655,
+    "category": "📸 Cameras & Accessories"
+  }
+]
